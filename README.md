@@ -1,8 +1,12 @@
 
-Name: Sakshi Prakash Ghadage
+Name: Sakshi Prakash Ghadage       
+
 Company: CodAlpha
+
 Domain: C Programming
+
 Student ID:CA/DF1/28413
+
 Internship Duration: January 2026 – February 2026
 
 
